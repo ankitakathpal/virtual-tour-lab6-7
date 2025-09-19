@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive 360° Virtual Tour</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container"></div>
+
+  <!-- Popup -->
+  <div id="popup" class="popup hidden">
+    <h2 id="popup-title"></h2>
+    <p id="popup-desc"></p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-controls">
+    <button onclick="movePrev()">⬅ Prev</button>
+    <button onclick="moveNext()">Next ➡</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
